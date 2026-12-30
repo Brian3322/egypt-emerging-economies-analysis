@@ -8,6 +8,8 @@ The analysis covers the period from 2000 to 2024 and focuses on key macroeconomi
 
 Microsoft Power BI was used to transform the raw economic data into an interactive dashboard for exploring historical trends and comparing economic performance across countries.
 
+![Dashboard Preview](2-%20Dashboard/final%20data%20with%20dashboard_page-0001.jpg)
+
 ## Countries Covered
 
 - Egypt
@@ -23,6 +25,23 @@ Microsoft Power BI was used to transform the raw economic data into an interacti
 - **Countries:** 5
 - **Economic Indicators:** 10
 - **Total Observations:** 1,250
+
+## Indicators
+
+The analysis uses the following ten World Bank indicators:
+
+| Indicator | WDI Code |
+|---|---|
+| GDP growth (annual %) | `NY.GDP.MKTP.KD.ZG` |
+| GDP per capita (constant 2015 US$) | `NY.GDP.PCAP.KD` |
+| GDP (current US$) | `NY.GDP.MKTP.CD` |
+| GDP per capita growth (annual %) | `NY.GDP.PCAP.KD.ZG` |
+| Inflation, consumer prices (annual %) | `FP.CPI.TOTL.ZG` |
+| Exports of goods and services (% of GDP) | `NE.EXP.GNFS.ZS` |
+| Imports of goods and services (% of GDP) | `NE.IMP.GNFS.ZS` |
+| Foreign direct investment, net inflows (% of GDP) | `BX.KLT.DINV.WD.GD.ZS` |
+| Population growth (annual %) | `SP.POP.GROW` |
+| GDP per person employed (constant 2021 PPP $) | `SL.GDP.PCAP.EM.KD` |
 
 ## Tools & Technologies
 
@@ -40,6 +59,7 @@ Key steps included:
 - Importing the original World Bank dataset into Power BI.
 - Transforming the dataset from wide format to long format using Unpivot Columns.
 - Extracting year values from the original column headers.
+- Removing unnecessary formatting from year values.
 - Renaming columns and assigning appropriate data types.
 - Reviewing column quality, distribution, and profiling across the entire dataset.
 - Inspecting negative values while preserving economically meaningful observations.
@@ -84,11 +104,14 @@ These interactive elements allow users to explore economic indicators across dif
 
 ## Project Files
 
-| File | Description |
+| Folder / File | Description |
 |---|---|
-| `final data with dashboard.pbix` | Power BI project containing the dashboard and report. |
-| `final data with dashboard.pdf` | PDF export of the dashboard. |
-| `final data with dashboard_page-0001.jpg` | Dashboard preview image. |
+| [`1- Data/1- raw data/`](1-%20Data/1-%20raw%20data/) | Original World Bank data files |
+| [`1- Data/2- processed data/`](1-%20Data/2-%20processed%20data/) | Cleaned and transformed dataset |
+| [`2- Dashboard/final data with dashboard.pbix`](2-%20Dashboard/final%20data%20with%20dashboard.pbix) | Power BI dashboard file |
+| [`2- Dashboard/final data with dashboard.pdf`](2-%20Dashboard/final%20data%20with%20dashboard.pdf) | PDF export of the dashboard |
+| [`2- Dashboard/final data with dashboard_page-0001.jpg`](2-%20Dashboard/final%20data%20with%20dashboard_page-0001.jpg) | Dashboard preview image |
+| [`3- report/Egypt_Emerging_Economies_Project_Report.pdf`](3-%20report/Egypt_Emerging_Economies_Project_Report.pdf) | Five-page project report covering the scope, indicators, data preparation, quality checks, dashboard, and limitations |
 
 ## Data Source
 
