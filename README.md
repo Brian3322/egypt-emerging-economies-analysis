@@ -8,7 +8,9 @@ The analysis covers the period from 2000 to 2024 and focuses on key macroeconomi
 
 Microsoft Power BI was used to transform the raw economic data into an interactive dashboard for exploring historical trends and comparing economic performance across countries.
 
-![Dashboard Preview](2-%20Dashboard/final%20data%20with%20dashboard_page-0001.jpg)
+<p align="center">
+  <img src="2-%20Dashboard/final%20data%20with%20dashboard_page-0001.jpg" alt="Dashboard Preview" width="750">
+</p>
 
 ## Countries Covered
 
